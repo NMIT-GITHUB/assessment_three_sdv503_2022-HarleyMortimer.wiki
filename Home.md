@@ -6,3 +6,5 @@ Above is two main sources that help make the calculator app.
 The main requirement was to use a  switch case statement that executes the code of one of the conditions based on a pattern match with the specified match expression.
 The second was to change the background ("console") and foreground color ("text").
 to print it all out just needed to use Console.WriteLine's and ReadLine's.
+
+ZenHub created at end but never used.
